@@ -15,5 +15,5 @@ R version 4.3.3 (2024-02-29)
 - Run `app/est/complete_case_main.R` for the complete case analysis.
 - Run `app/est/aipw_sep_main.R` for causal estimation in the separate analysis.
 - Run `app/est/aipw_grouped_main.R` for causal estimation in the grouped analysis.
-- Run `app/cont/pseudo_R2_sep_main.R` for contextualization in the separate analysis.
-- Run `app/cont/pseudo_R2_grouped_main.R` for contextualization in the grouped analysis.
+- Run `app/pseudo_R2/pseudo_R2_sep_main.R` for contextualization in the separate analysis.
+- Run `app/pseudo_R2/pseudo_R2_grouped_main.R` for contextualization in the grouped analysis.
