@@ -1,5 +1,5 @@
 # Sen_Causal_AIPW
-R code for paper "Sensitivity Analysis for Causal Effect Estimation with Missing Not at Random Exposure and Confounders".
+R code for the paper "Sensitivity Analysis for Causal Effect Estimation with Missing Not at Random Exposure and Confounders".
 
 ## R version
 R version 4.3.3 (2024-02-29)
