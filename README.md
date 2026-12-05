@@ -10,3 +10,8 @@ R version 4.3.3 (2024-02-29)
 - Run `sim2/sim2_main.R` for sensitivity analysis with two partially observed confounders.
 - Run `sim3/interactions_main.R` for sensitivity analysis with interaction terms in the selection bias function.
 - Run `sim3/spline_main.R` for sensitivity analysis with a spline-based selection bias function.
+
+## Code for the application
+- Run `app/complete_case_main.R` for the complete case analysis.
+- Run `app/aipw_sep_main.R` for causal estimation in the separate analysis.
+- - Run `app/aipw_grouped_main.R` for causal estimation in the grouped analysis.
