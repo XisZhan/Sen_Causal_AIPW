@@ -1,9 +1,10 @@
 # Sen_Causal_AIPW
 R code for paper "Sensitivity Analysis for Causal Effect Estimation with Missing Not at Random Exposure and Confounders".
 
-## 
-Run sim1/dr_main.R for doubly robustness of the estimators.
-Run sim1/sim1_main.R for sensitivity analysis for one partially observed confounder.
-Run sim2/sim2_main.R for sensitivity analysis for two partially observed confounder.
-Run sim3/interactions_main.R for sensitivity analysis with interactions.
-Run sim3/spline_main.R for sensitivity analysis with spline function.
+## Running the simulations
+
+- Run `sim1/dr_main.R` to evaluate the double robustness of the estimators.
+- Run `sim1/sim1_main.R` for sensitivity analysis with one partially observed confounder.
+- Run `sim2/sim2_main.R` for sensitivity analysis with two partially observed confounders.
+- Run `sim3/interactions_main.R` for sensitivity analysis with interaction terms in the selection bias function.
+- Run `sim3/spline_main.R` for sensitivity analysis with a spline-based selection bias function.
