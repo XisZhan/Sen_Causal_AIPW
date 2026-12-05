@@ -12,6 +12,8 @@ R version 4.3.3 (2024-02-29)
 - Run `sim3/spline_main.R` for sensitivity analysis with a spline-based selection bias function.
 
 ## Code for the application
-- Run `app/complete_case_main.R` for the complete case analysis.
-- Run `app/aipw_sep_main.R` for causal estimation in the separate analysis.
-- Run `app/aipw_grouped_main.R` for causal estimation in the grouped analysis.
+- Run `app/est/complete_case_main.R` for the complete case analysis.
+- Run `app/est/aipw_sep_main.R` for causal estimation in the separate analysis.
+- Run `app/est/aipw_grouped_main.R` for causal estimation in the grouped analysis.
+- Run `app/cont/pseudo_R2_sep_main.R` for contextualization in the separate analysis.
+- Run `app/cont/pseudo_R2_grouped_main.R` for contextualization in the grouped analysis.
